@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2024諾貝爾生醫獎 _microRNA｜臺北市麗山高中生物科林獻升老師製作</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #657089;
+      --paper: #fffdf7;
+      --line: #e5dfd2;
+      --deep: #153d3f;
+      --teal: #0f766e;
+      --leaf: #4d7c0f;
+      --plum: #6d28d9;
+      --coral: #c2410c;
+      --gold: #b7791f;
+      --blue: #1d4ed8;
+      --soft-teal: #e5f6f3;
+      --soft-leaf: #f0f7df;
+      --soft-plum: #f4efff;
+      --soft-coral: #fff0e7;
+      --soft-gold: #fff7dc;
+      --shadow: 0 18px 45px rgba(23, 32, 51, 0.13);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+      background:
+        linear-gradient(140deg, rgba(15, 118, 110, 0.13), transparent 30%),
+        linear-gradient(300deg, rgba(109, 40, 217, 0.10), transparent 28%),
+        #f5f1e8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img, video, audio {
+      display: block;
+      max-width: 100%;
+    }
+
+    .shell {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid rgba(229, 223, 210, 0.88);
+      background: rgba(255, 253, 247, 0.93);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      color: var(--deep);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #334155;
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover {
+      color: var(--teal);
+      background: var(--soft-teal);
+    }
+
+    header {
+      padding: 54px 0 34px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(330px, 0.96fr);
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .hero-copy {
+      padding: 46px;
+      border-radius: 8px;
+      color: white;
+      background:
+        linear-gradient(135deg, rgba(21, 61, 63, 0.97), rgba(15, 118, 110, 0.88)),
+        radial-gradient(circle at 92% 8%, rgba(183, 121, 31, 0.55), transparent 34%);
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      padding: 6px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      border-radius: 999px;
+      color: #fef3c7;
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    h1 {
+      margin: 22px 0 16px;
+      font-size: clamp(2.15rem, 5vw, 4.8rem);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+
+    .hero-copy p {
+      max-width: 760px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.12rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .btn.primary {
+      color: var(--deep);
+      background: #fde68a;
+    }
+
+    .btn.ghost {
+      color: white;
+      border-color: rgba(255, 255, 255, 0.44);
+    }
+
+    .hero-visual {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 247, 0.93);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: white;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .metric {
+      min-height: 104px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--coral);
+      font-size: 1.68rem;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    main {
+      padding-bottom: 64px;
+    }
+
+    section {
+      margin-top: 34px;
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 247, 0.95);
+      box-shadow: 0 8px 24px rgba(23, 32, 51, 0.06);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--deep);
+      font-size: clamp(1.55rem, 3vw, 2.35rem);
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 580px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      color: var(--coral);
+      font-size: 1.18rem;
+    }
+
+    .lead {
+      color: #334155;
+      font-size: 1.08rem;
+    }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .concept {
+      min-height: 210px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .concept:nth-child(1) { border-top: 5px solid var(--teal); }
+    .concept:nth-child(2) { border-top: 5px solid var(--leaf); }
+    .concept:nth-child(3) { border-top: 5px solid var(--plum); }
+    .concept:nth-child(4) { border-top: 5px solid var(--coral); }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .step {
+      min-height: 128px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .step b {
+      display: block;
+      color: var(--deep);
+      font-size: 1.02rem;
+    }
+
+    .step span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .video-wrap {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #0f172a;
+    }
+
+    video, iframe.video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      background: #0f172a;
+    }
+
+    .audio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .audio-card {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .audio-card audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .note {
+      padding: 18px;
+      border-left: 5px solid var(--gold);
+      border-radius: 8px;
+      background: var(--soft-gold);
+      color: #5b3b06;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 12px;
+    }
+
+    .time-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .time-item strong {
+      color: var(--plum);
+      font-size: 1.05rem;
+    }
+
+    .lesson-table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .lesson-table th,
+    .lesson-table td {
+      padding: 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .lesson-table th {
+      color: white;
+      background: var(--deep);
+    }
+
+    .lesson-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .resource {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .resource:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(23, 32, 51, 0.12);
+    }
+
+    .thumb {
+      display: grid;
+      min-height: 186px;
+      place-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: #f4f6f4;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .thumb.symbol {
+      color: var(--deep);
+      font-size: 3rem;
+      font-weight: 900;
+    }
+
+    .resource-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 18px;
+    }
+
+    .tag {
+      align-self: flex-start;
+      margin-bottom: 10px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--soft-plum);
+      color: var(--plum);
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .resource p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .resource-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+
+    .mini-btn {
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--deep);
+      background: #fff;
+      font-size: 0.9rem;
+      font-weight: 900;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--teal);
+      background: var(--soft-teal);
+    }
+
+    .question-bank {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .q-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .q-card b {
+      color: var(--coral);
+    }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .source-list li {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .source-list a {
+      color: var(--blue);
+      font-weight: 900;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .concept-grid,
+      .resource-grid,
+      .question-bank {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .shell {
+        width: min(100% - 20px, 1180px);
+      }
+
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 0;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero-copy,
+      section {
+        padding: 24px;
+      }
+
+      .metric-grid,
+      .concept-grid,
+      .resource-grid,
+      .question-bank,
+      .process,
+      .audio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head,
+      .time-item {
+        display: block;
+      }
+
+      .lesson-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="shell nav" aria-label="主導覽">
+      <a class="brand" href="#top">臺北市麗山高中生物科｜林獻升老師製作</a>
+      <div class="nav-links">
+        <a href="#concept">核心概念</a>
+        <a href="#media">影音教材</a>
+        <a href="#lesson">教學流程</a>
+        <a href="#resources">素材庫</a>
+        <a href="#assessment">評量設計</a>
+      </div>
+    </nav>
+  </div>
+
+  <header id="top">
+    <div class="shell hero">
+      <div class="hero-copy">
+        <span class="eyebrow">2024 Nobel Prize in Physiology or Medicine</span>
+        <h1>2024諾貝爾生醫獎 _microRNA</h1>
+        <p>這份教學網頁將資料夾內的學習單、教學簡報、補充文章、資訊圖、影音素材與既有網頁整理為一套完整課程。課程主軸聚焦維克多．安布羅斯與蓋瑞．魯夫昆如何從秀麗隱桿線蟲的發育時序，發現 microRNA 及其在轉錄後基因調控中的作用，並連結高中生物的中心法則、基因表現調控、RNA 干擾、疾病診斷與新型 RNA 藥物。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#media">播放影音教材</a>
+          <a class="btn ghost" href="#resources">開啟全部素材</a>
+        </div>
+      </div>
+      <aside class="hero-visual" aria-label="課程視覺摘要">
+        <img src="assets_教學網頁/micro RNA簡介圖1.png" alt="microRNA 簡介圖">
+        <div class="metric-grid">
+          <div class="metric"><strong>22</strong><span>成熟 miRNA 約 22 個核苷酸</span></div>
+          <div class="metric"><strong>1993</strong><span>lin-4 與 lin-14 調控機制發表</span></div>
+          <div class="metric"><strong>2000</strong><span>let-7 顯示保守性與普遍性</span></div>
+          <div class="metric"><strong>1000+</strong><span>人類基因組已知 miRNA 超過千種</span></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="concept">
+      <div class="section-head">
+        <h2>核心概念地圖</h2>
+        <p>依資料夾內學生版、補充文章與簡報內容，將 microRNA 課程拆成四個高中生物可掌握的概念支點。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept">
+          <h3>中心法則之外的調控層</h3>
+          <p>DNA 轉錄成 mRNA，mRNA 再轉譯為蛋白質；microRNA 的發現提醒學生，mRNA 形成後仍可能被「轉錄後調控」精細地降低、延後或關閉蛋白質產生。</p>
+        </article>
+        <article class="concept">
+          <h3>小 RNA，不編碼蛋白質</h3>
+          <p>miRNA 長度約 22 個核苷酸，本身不製造蛋白質，卻能與特定 mRNA 的 3' UTR 互補配對，像協調員一樣控制哪些食譜影本可以交給核糖體。</p>
+        </article>
+        <article class="concept">
+          <h3>RISC 是執行沉默的工具</h3>
+          <p>成熟 miRNA 會裝載到 Argonaute 等蛋白組成的 RISC 複合體，依互補程度造成 mRNA 降解或轉譯抑制，讓基因表現呈現可微調的網絡控制。</p>
+        </article>
+        <article class="concept">
+          <h3>從線蟲到疾病醫學</h3>
+          <p>lin-4、lin-14 與 let-7 的故事說明基礎研究如何變成通則；今日 miRNA 與癌症、心血管疾病、神經退化、診斷標記與 RNA 藥物開發高度相關。</p>
+        </article>
+      </div>
+      <div class="process" aria-label="microRNA 生合成與作用流程">
+        <div class="step"><b>1. pri-miRNA</b><span>miRNA 基因由 RNA polymerase II 轉錄出初始長鏈。</span></div>
+        <div class="step"><b>2. Drosha 剪切</b><span>細胞核中加工成約 70 nt 的髮夾狀 pre-miRNA。</span></div>
+        <div class="step"><b>3. Exportin-5</b><span>pre-miRNA 被運送到細胞質。</span></div>
+        <div class="step"><b>4. Dicer 加工</b><span>剪切形成約 22 nt 的成熟 miRNA 雙鏈。</span></div>
+        <div class="step"><b>5. RISC 沉默</b><span>導向鏈引導 RISC 辨識 mRNA，造成降解或轉譯抑制。</span></div>
+      </div>
+    </section>
+
+    <section id="media">
+      <div class="section-head">
+        <h2>原始影片與語音教材</h2>
+        <p>影音素材適合作為課程導入、學生自學或課後複習；本頁直接連結資料夾內原始檔案。</p>
+      </div>
+      <div class="two-col">
+        <div class="video-wrap">
+          <iframe class="video-frame" src="https://drive.google.com/file/d/1b2AqT_SH8GtX5NOqosDVoVxo-ljeKG0v/preview" allow="autoplay"></iframe>
+        </div>
+        <div>
+          <h3>導入提問</h3>
+          <p class="lead">如果每個細胞幾乎都擁有相同 DNA，為什麼神經細胞、肌肉細胞與肝細胞會長得不同、做的事也不同？</p>
+          <p>建議先讓學生用「圖書館餐廳」比喻複習 DNA、mRNA 與蛋白質，再追問：當食譜影本太多、出餐時間不同、份量需要微調時，細胞還需要哪一層控制？接著導入 microRNA 作為轉錄後基因調控的出餐協調員。</p>
+          <div class="resource-actions">
+            <a class="mini-btn" href="https://drive.google.com/file/d/1b2AqT_SH8GtX5NOqosDVoVxo-ljeKG0v/view?usp=sharing">開啟 MP4</a>
+            <a class="mini-btn" href="https://drive.google.com/file/d/1rwO_zy1JaiWT7RWipHm11xVP6yFGxxjK/view?usp=sharing">開啟舊版學生網頁</a>
+          </div>
+        </div>
+      </div>
+      <div class="audio-grid">
+        <article class="audio-card">
+          <h3>深度解析語音</h3>
+          <p>從線蟲到癌症、心臟病與中心法則的延伸解析。</p>
+          <iframe src="https://drive.google.com/file/d/1E1SM4rnWRGixq1IzP8bcaNHVpqU63ykc/preview" width="100%" height="80" style="border:none; border-radius:8px; background:#fff;"></iframe>
+        </article>
+        <article class="audio-card">
+          <h3>圖書館餐廳語音</h3>
+          <p>以生活化比喻說明 microRNA 如何顛覆中心法則的單一路徑想像。</p>
+          <iframe src="https://drive.google.com/file/d/18HVRrp5KWU7QMQC0erMKXnk2NGYVW7FG/preview" width="100%" height="80" style="border:none; border-radius:8px; background:#fff;"></iframe>
+        </article>
+      </div>
+    </section>
+
+    <section id="lesson">
+      <div class="section-head">
+        <h2>建議教學流程</h2>
+        <p>可作為一至二節課的延伸教材，也能放進選修生物的基因表現調控或生物科技單元。</p>
+      </div>
+      <table class="lesson-table">
+        <thead>
+          <tr>
+            <th>階段</th>
+            <th>教學活動</th>
+            <th>搭配素材</th>
+            <th>學習重點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>課前預習</td>
+            <td>閱讀學生版學習單前半，標記 DNA、mRNA、protein 與 miRNA 在比喻中的角色。</td>
+            <td>學生版 PDF / DOCX、micro RNA 簡介圖</td>
+            <td>中心法則、非編碼 RNA、轉錄後調控。</td>
+          </tr>
+          <tr>
+            <td>影片導入</td>
+            <td>播放「微小核糖核酸革命」，請學生回答 microRNA 為何不是負責製作蛋白質，卻能影響蛋白質數量。</td>
+            <td>MP4 影片、語音摘要</td>
+            <td>基因表現的多層調控。</td>
+          </tr>
+          <tr>
+            <td>機制建構</td>
+            <td>用簡報說明 pri-miRNA、Drosha、Dicer、RISC、種子序列、3' UTR 與 mRNA 降解/轉譯抑制。</td>
+            <td>三份教學簡報、PPTX</td>
+            <td>RNA 加工、互補配對、基因沉默。</td>
+          </tr>
+          <tr>
+            <td>科學史討論</td>
+            <td>比較 lin-4、lin-14 與 let-7，討論為什麼 1993 年的發現一開始被視為線蟲特例。</td>
+            <td>補充文章、felo 報告</td>
+            <td>模式生物、證據累積、科學典範轉移。</td>
+          </tr>
+          <tr>
+            <td>應用與評量</td>
+            <td>討論 miRNA mimic、antimiR、診斷標記、脫靶效應與藥物遞送挑戰，最後完成素養題。</td>
+            <td>補充文章、評量討論題</td>
+            <td>生醫應用、倫理議題、資料分析。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>科學故事時間線</h2>
+        <p>把學生版與補充文章中的科學史脈絡濃縮為可投影的敘事線。</p>
+      </div>
+      <div class="timeline">
+        <div class="time-item"><strong>1980s</strong><span>安布羅斯與魯夫昆研究秀麗隱桿線蟲的發育時序，聚焦 lin-4 與 lin-14 兩個基因。</span></div>
+        <div class="time-item"><strong>1993</strong><span>安布羅斯團隊發現 lin-4 產生短小非編碼 RNA；魯夫昆團隊證明 lin-4 透過 lin-14 mRNA 的 3' UTR 進行轉錄後抑制。</span></div>
+        <div class="time-item"><strong>2000</strong><span>let-7 被發現並證明在多種動物中高度保守，讓 microRNA 從線蟲特例變成普遍調控原理。</span></div>
+        <div class="time-item"><strong>2000s</strong><span>全球 miRNA 研究快速展開，科學家陸續發現其參與發育、分化、代謝、凋亡與疾病調控。</span></div>
+        <div class="time-item"><strong>2024</strong><span>維克多．安布羅斯與蓋瑞．魯夫昆因發現 microRNA 及其在轉錄後基因調控中的作用獲得諾貝爾生理學或醫學獎。</span></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="section-head">
+        <h2>完整教學素材庫</h2>
+        <p>所有連結皆指向原資料夾內檔案；PDF 可直接預覽，DOCX/PPTX 適合下載後編修。</p>
+      </div>
+      <div class="resource-grid">
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/12BKPp_tn99VDRAZMqQC12dLsMOfeBJMW/view?usp=sharing"><img src="assets_教學網頁/2024諾貝爾生醫獎_micro RNA_學生版.jpg" alt="學生版學習單預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學習單</span>
+            <h3>2024 諾貝爾生醫獎 microRNA 學生版</h3>
+            <p>含中心法則比喻、miRNA 定義、發現歷程、臨床應用與深度思考題。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/12BKPp_tn99VDRAZMqQC12dLsMOfeBJMW/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1H8OOh9NfsrWn0wLf5-yqio7o7fgKRJig/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1DiwiKchZ1FgY8JpsEYfcTNbUNS0PLRUJ/view?usp=sharing"><img src="assets_教學網頁/micro RNA簡介圖1.png" alt="microRNA 簡介圖 1"></a>
+          <div class="resource-body">
+            <span class="tag">圖解素材</span>
+            <h3>micro RNA 簡介圖 1</h3>
+            <p>可作為首頁主視覺、課堂投影或學習單前置圖說，協助學生快速建立圖像化理解。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1DiwiKchZ1FgY8JpsEYfcTNbUNS0PLRUJ/view?usp=sharing">PNG</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1Q7dipBS451BdD6yCTEIRJGSeVi0_xXvF/view?usp=sharing"><img src="assets_教學網頁/micro RNA簡介圖2.png" alt="microRNA 簡介圖 2"></a>
+          <div class="resource-body">
+            <span class="tag">圖解素材</span>
+            <h3>micro RNA 簡介圖 2</h3>
+            <p>補充 microRNA 作用與基因調控脈絡，適合搭配簡報或課堂問答使用。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1Q7dipBS451BdD6yCTEIRJGSeVi0_xXvF/view?usp=sharing">PNG</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1D9Lv9g7ZWv1YFy9w__kLwk7jKOiWrt3m/view?usp=sharing"><img src="assets_教學網頁/簡報__2024諾貝爾生醫獎：micro RNA的發現與應用.jpg" alt="microRNA 發現與應用簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教學簡報</span>
+            <h3>micro RNA 的發現與應用</h3>
+            <p>主簡報素材，含中心法則、miRNA 機制、科學家與發現應用，可作為完整授課投影片。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1D9Lv9g7ZWv1YFy9w__kLwk7jKOiWrt3m/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1vLxyM7LitSC807bt2b2iSPTjhLKdhKTj/view?usp=sharing">PPTX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1I1AfxfJEJmPOxg-IY-nrs46i2dK0jART/view?usp=sharing"><img src="assets_教學網頁/簡報__2024諾貝爾生醫獎_micro RNA教學簡報(筆記風格).jpg" alt="筆記風格簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教學簡報</span>
+            <h3>micro RNA 教學簡報筆記風格</h3>
+            <p>適合學生自學與教師投影講解，版面偏向筆記整理與概念回顧。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1I1AfxfJEJmPOxg-IY-nrs46i2dK0jART/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1urz_OgB2JKtBGzwFj30uR21UDVw11tz1/view?usp=sharing"><img src="assets_教學網頁/簡報__2024諾貝爾生醫獎_micro RNA教學簡報LM.jpg" alt="LM 教學簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教學簡報</span>
+            <h3>micro RNA 教學簡報 LM</h3>
+            <p>可作為另一版課程投影片，適合補充不同視覺與講述節奏。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1urz_OgB2JKtBGzwFj30uR21UDVw11tz1/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/19E5fnbzzerGcia6pVR7eZ27H0EV5Galm/view?usp=sharing"><img src="assets_教學網頁/補充__微型核醣核酸.jpg" alt="微型核醣核酸補充文章預覽"></a>
+          <div class="resource-body">
+            <span class="tag">補充文章</span>
+            <h3>微型核醣核酸：潛力與挑戰</h3>
+            <p>深入說明發現歷程、生合成路徑、RISC 機制、診斷標記與 miRNA 藥物策略。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/19E5fnbzzerGcia6pVR7eZ27H0EV5Galm/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1ovOdjTbYQ2UtgK5z1X6z_l-GhwhdzfZF/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/17YVcso9S0__rk9S2OzFluh0EbPCuI28o/view?usp=sharing"><img src="assets_教學網頁/補充__2024諾貝爾生醫獎_felo.jpg" alt="felo 補充報告預覽"></a>
+          <div class="resource-body">
+            <span class="tag">補充文章</span>
+            <h3>2024 諾貝爾生醫獎 felo 報告</h3>
+            <p>整理獲獎理由、科學史背景、轉錄後調控典範與臨床應用前景。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/17YVcso9S0__rk9S2OzFluh0EbPCuI28o/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/11VOyvuU9hlX6pgjylsoXfA1TzGTp0vCx/view?usp=sharing"><img src="assets_教學網頁/網頁__2024諾貝爾生醫獎_micro RNA_學生版（網頁）.jpg" alt="既有網頁 PDF 預覽"></a>
+          <div class="resource-body">
+            <span class="tag">既有網頁</span>
+            <h3>學生版既有網頁與 PDF</h3>
+            <p>保留原本已製作的學生版網頁，可作為學生閱讀版或和新版教學整合頁互相搭配。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1rwO_zy1JaiWT7RWipHm11xVP6yFGxxjK/view?usp=sharing">HTML</a><a class="mini-btn" href="https://drive.google.com/file/d/11VOyvuU9hlX6pgjylsoXfA1TzGTp0vCx/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb symbol" href="https://drive.google.com/file/d/1b2AqT_SH8GtX5NOqosDVoVxo-ljeKG0v/view?usp=sharing">MP4</a>
+          <div class="resource-body">
+            <span class="tag">原始影片</span>
+            <h3>微小核糖核酸革命</h3>
+            <p>本機影片檔，可離線播放；適合課程導入與課後複習。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1b2AqT_SH8GtX5NOqosDVoVxo-ljeKG0v/view?usp=sharing">MP4</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb symbol" href="https://drive.google.com/file/d/1E1SM4rnWRGixq1IzP8bcaNHVpqU63ykc/view?usp=sharing">M4A</a>
+          <div class="resource-body">
+            <span class="tag">語音教材</span>
+            <h3>諾獎深度解析語音</h3>
+            <p>可提供學生通勤或自學聆聽，補充 microRNA 對中心法則與疾病醫學的影響。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1E1SM4rnWRGixq1IzP8bcaNHVpqU63ykc/view?usp=sharing">M4A</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb symbol" href="https://drive.google.com/file/d/18HVRrp5KWU7QMQC0erMKXnk2NGYVW7FG/view?usp=sharing">MP3</a>
+          <div class="resource-body">
+            <span class="tag">語音教材</span>
+            <h3>圖書館餐廳的神秘協調員</h3>
+            <p>以比喻方式重新包裝中心法則與 microRNA 調控，適合低門檻導入。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/18HVRrp5KWU7QMQC0erMKXnk2NGYVW7FG/view?usp=sharing">MP3</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <div class="section-head">
+        <h2>評量與討論題設計</h2>
+        <p>資料夾中目前未見獨立考卷檔；此處依現有學習單、補充文章與簡報整理可直接使用的課堂評量方向。</p>
+      </div>
+      <div class="question-bank">
+        <article class="q-card">
+          <h3>基礎概念題</h3>
+          <p><b>題目方向：</b>請學生比較 DNA、mRNA、miRNA、蛋白質的功能，並說明 miRNA 為何屬於非編碼 RNA。</p>
+        </article>
+        <article class="q-card">
+          <h3>機制推論題</h3>
+          <p><b>題目方向：</b>若某 miRNA 的種子序列突變，推測它對目標 mRNA 辨識、RISC 結合與蛋白質產量會造成什麼影響。</p>
+        </article>
+        <article class="q-card">
+          <h3>科學史與素養題</h3>
+          <p><b>題目方向：</b>為什麼 lin-4 的發現一開始被忽視，而 let-7 的保守性發現能改變學界看法？</p>
+        </article>
+        <article class="q-card">
+          <h3>資料判讀題</h3>
+          <p><b>題目方向：</b>給定 mRNA 與蛋白質表現量，判斷 miRNA 可能造成 mRNA 降解或轉譯抑制。</p>
+        </article>
+        <article class="q-card">
+          <h3>應用分析題</h3>
+          <p><b>題目方向：</b>比較 miRNA mimic 與 antimiR 的治療邏輯，說明各自適合補充或抑制哪一類疾病相關 miRNA。</p>
+        </article>
+        <article class="q-card">
+          <h3>倫理討論題</h3>
+          <p><b>題目方向：</b>若血液 miRNA 可預測疾病風險，討論個人隱私、保險使用、焦慮與預防醫學的利弊。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>外部參考來源</h2>
+        <p>本頁主要根據資料夾內文件整理；以下列出適合教師備課與學生延伸閱讀的公開來源。</p>
+      </div>
+      <ul class="source-list">
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2024/summary/">The Nobel Prize in Physiology or Medicine 2024</a>：諾貝爾獎官方介紹，說明獲獎者與獲獎理由。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2024/press-release/">Nobel Prize 2024 Press Release</a>：官方新聞稿，適合教師確認 microRNA 與 post-transcriptional gene regulation 的正式表述。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2024/advanced-information/">Advanced information</a>：較完整的官方背景資料，適合延伸至大學先修或專題探究。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">臺北市麗山高中生物科 林獻升老師製作｜2024諾貝爾生醫獎 _microRNA 教學網頁</div>
+  </footer>
+</body>
+</html>
